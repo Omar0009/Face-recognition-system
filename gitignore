@@ -1,11 +1,7 @@
 __pycache__/
 *.py[cod]
-.env
+faces/
+face_data.db
+attendance*.csv
 venv/
 .venv/
-known_faces/
-dataset/
-*.jpg
-*.jpeg
-*.png
-*.pkl
